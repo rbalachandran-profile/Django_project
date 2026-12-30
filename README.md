@@ -1,5 +1,7 @@
-Project Link
+Live Project
 
-Original Project (Claude Artifact):
+🚀 Student Attendance Management System
 
-"Open Student Attendance Project" (https://claude.ai/code/artifact/e2e10e22-fe13-4361-a576-bc3df8cd5d61)
+"Click Here to Open CampusAttend" (https://campusattend-ten.vercel.app)
+
+Live Demo: https://campusattend-ten.vercel.app
